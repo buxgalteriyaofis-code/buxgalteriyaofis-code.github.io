@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "uz.buxgalteriyaofis.kirimchiqim",
+        "sha256_cert_fingerprints": ["28:56:E6:60:E6:89:84:00:53:15:98:D8:B6:76:11:61:3C:7A:68:3B:30:83:32:5C:DC:43:E9:92:E1:93:D9:66"]
+      }
+    }]
